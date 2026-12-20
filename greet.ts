@@ -1,5 +1,5 @@
 export function greet(name: string) {
-  return `Hello, ${name}!`;
+  return `Hi there, ${name}!`;
 }
 
 export const version = 1;
